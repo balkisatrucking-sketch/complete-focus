@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Complete Focus – Deep Work, Done Right</title>
+  <meta name="description" content="Complete Focus is a free Pomodoro-style focus timer for iPhone and iPad. Track sessions, manage tasks, and build a deep work habit." />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #0a0f1a; color: #e8e8f0; }
+
+    /* Hero */
+    .hero { min-height: 100vh; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; padding: 60px 24px; background: radial-gradient(ellipse at 50% 0%, #1a3a2a 0%, #0a0f1a 70%); }
+    .hero-icon { font-size: 80px; margin-bottom: 24px; }
+    .hero h1 { font-size: clamp(2.4rem, 6vw, 4rem); font-weight: 900; color: #4caf82; line-height: 1.1; letter-spacing: -1px; }
+    .hero p { margin-top: 16px; font-size: clamp(1rem, 2.5vw, 1.25rem); color: #90a890; max-width: 540px; line-height: 1.6; }
+    .cta { display: inline-block; margin-top: 36px; background: #4caf82; color: #0a0f1a; font-weight: 800; font-size: 1.1rem; padding: 16px 36px; border-radius: 14px; text-decoration: none; transition: opacity 0.2s; }
+    .cta:hover { opacity: 0.85; }
+    .badge { margin-top: 16px; font-size: 0.85rem; color: #607060; }
+
+    /* Features */
+    .features { max-width: 960px; margin: 0 auto; padding: 80px 24px; display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 24px; }
+    .feature-card { background: #111a11; border: 1px solid #1e2e1e; border-radius: 20px; padding: 32px 28px; }
+    .feature-card .icon { font-size: 2.2rem; margin-bottom: 16px; }
+    .feature-card h3 { font-size: 1.15rem; font-weight: 700; color: #4caf82; margin-bottom: 10px; }
+    .feature-card p { color: #90a890; line-height: 1.6; font-size: 0.95rem; }
+
+    /* How it works */
+    .how { background: #0d150d; padding: 80px 24px; text-align: center; }
+    .how h2 { font-size: 2rem; font-weight: 800; color: #e8e8f0; margin-bottom: 48px; }
+    .steps { display: flex; flex-wrap: wrap; justify-content: center; gap: 32px; max-width: 860px; margin: 0 auto; }
+    .step { flex: 1; min-width: 180px; max-width: 220px; }
+    .step-num { width: 48px; height: 48px; border-radius: 50%; background: #4caf82; color: #0a0f1a; font-weight: 900; font-size: 1.2rem; display: flex; align-items: center; justify-content: center; margin: 0 auto 16px; }
+    .step h4 { font-weight: 700; color: #e8e8f0; margin-bottom: 8px; }
+    .step p { color: #708070; font-size: 0.9rem; line-height: 1.5; }
+
+    /* CTA bottom */
+    .bottom-cta { text-align: center; padding: 80px 24px; }
+    .bottom-cta h2 { font-size: 2rem; font-weight: 800; color: #e8e8f0; margin-bottom: 12px; }
+    .bottom-cta p { color: #708070; margin-bottom: 32px; }
+
+    footer { text-align: center; padding: 32px 24px; color: #406040; font-size: 0.85rem; border-top: 1px solid #1a2a1a; }
+    footer a { color: #4caf82; text-decoration: none; margin: 0 10px; }
+  </style>
+</head>
+<body>
+
+  <section class="hero">
+    <div class="hero-icon">🎯</div>
+    <h1>Deep Work,<br>Done Right.</h1>
+    <p>Complete Focus is a free Pomodoro-style focus timer for iPhone and iPad. Build a deep work habit, track your sessions, and get more done every day.</p>
+    <a class="cta" href="https://apps.apple.com/app/complete-focus/id6746823734">Download Free on the App Store</a>
+    <p class="badge">Free · No subscription · iPhone &amp; iPad</p>
+  </section>
+
+  <section class="features">
+    <div class="feature-card">
+      <div class="icon">⏱️</div>
+      <h3>Pomodoro Timer</h3>
+      <p>Customizable focus sessions with short and long breaks. Work in focused bursts and recharge on schedule.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">✅</div>
+      <h3>Task Tracking</h3>
+      <p>Add tasks before each session and check them off as you go. Every session is logged with what you accomplished.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">📊</div>
+      <h3>Session History</h3>
+      <p>See your total focus time, streaks, and productivity trends over days and weeks.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🔔</div>
+      <h3>Smart Notifications</h3>
+      <p>Get notified the moment your session or break ends so you never lose your flow.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">🎨</div>
+      <h3>Clean Design</h3>
+      <p>A distraction-free interface designed to help you stay in the zone, not fidget with settings.</p>
+    </div>
+    <div class="feature-card">
+      <div class="icon">💸</div>
+      <h3>Completely Free</h3>
+      <p>No paywalls, no subscriptions. Complete Focus is supported by a small banner ad and always will be free.</p>
+    </div>
+  </section>
+
+  <section class="how">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <div class="step-num">1</div>
+        <h4>Set Your Goal</h4>
+        <p>Add a task and choose your session length.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">2</div>
+        <h4>Focus</h4>
+        <p>Work distraction-free until the timer ends.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">3</div>
+        <h4>Take a Break</h4>
+        <p>Recharge with a timed short or long break.</p>
+      </div>
+      <div class="step">
+        <div class="step-num">4</div>
+        <h4>Track Progress</h4>
+        <p>Review your history and build your streak.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="bottom-cta">
+    <h2>Start focusing today.</h2>
+    <p>Free forever. No account needed. Just focus.</p>
+    <a class="cta" href="https://apps.apple.com/app/complete-focus/id6746823734">Download on the App Store</a>
+  </section>
+
+  <footer>
+    <p>
+      &copy; 2026 Balkisa Trucking.
+      <a href="https://balkisatrucking-sketch.github.io/complete-focus-support/">Support</a>
+      <a href="https://balkisatrucking-sketch.github.io/complete-focus-privacy/">Privacy Policy</a>
+    </p>
+  </footer>
+
+</body>
+</html>
